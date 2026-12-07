@@ -1,6 +1,6 @@
 # Claude API routing
 
-Last verified: 2026-11-23
+Last verified: 2026-12-07
 
 For Claude API/SDK implementation, prefer current first-party references and Anthropic's official `claude-api` Agent Skill when it is available. That official skill is designed to supply up-to-date API reference material and language-specific SDK guidance.
 
@@ -44,6 +44,12 @@ As of the October 9, 2026 Platform release notes, **dynamic workflows** are in b
 
 For independent work that merits orchestration, set a session budget before running, and distinguish paused, failed and completed workflow runs. Prefer a single agent or a direct tool call for small tasks. Documentation of a beta is not evidence of account access, an executed run or improved real-world quality.
 
+## December 2026: Managed Agents on Bedrock and Terraform
+
+- December 1: AWS-operated and AWS-billed Managed Agents entered beta on Amazon Bedrock. Authentication is AWS IAM signing, not an Anthropic API key. Its SDK route uses the Bedrock client and dedicated agent/session/memory-store types; the execution environment and tool permissions are AWS-specific. Check the provider's API differences, regional availability, execution identity and billing before deployment; this is not proof that Anthropic-hosted features are all available there.
+- December 3: the official Terraform provider `anthropics/anthropic` entered beta for organization and Managed Agents resources. Provider/resource coverage differs by platform. Treat plan/apply, credentials, Terraform state and deletions as infrastructure operations: pin the intended organization, inspect the plan and require the applicable deployment approval. No provider install or cloud resource change was performed.
+- December 4: Enterprise inference-hook file checks cover selected app uploads, not all data ingress. See the current data-retention and file-check docs before designing restricted-data workflows.
+
 ## Sources
 
 - https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill
@@ -58,3 +64,6 @@ For independent work that merits orchestration, set a session budget before runn
 - https://platform.claude.com/docs/en/build-with-claude/text-watermark
 - https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections
 - https://platform.claude.com/docs/en/managed-agents/self-hosted
+- https://platform.claude.com/docs/en/managed-agents/amazon-bedrock
+- https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform
+- https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks

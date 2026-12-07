@@ -9,12 +9,12 @@ Academy is used as the **learning sequence**, not as the canonical source for vo
 | Claude fundamentals | not started | `references/surfaces.md` | Anthropic product/docs pages |
 | Prompting | not started | `references/prompting.md` | Anthropic prompt engineering docs |
 | Claude Code | not started | `references/claude-code.md` | Claude Code docs |
-| Agent Skills | not started | `references/agent-skills.md` | Claude Platform + Claude Code docs |
+| Agent Skills | partial lesson 3 text, 2026-12-07; no course completion | `references/agent-skills.md` | Claude Platform + Claude Code docs |
 | MCP | not started | `references/mcp.md` | Claude Code / Claude Platform docs |
 | Claude API | not started | `references/api-routing.md` | Official `claude-api` skill + Platform docs |
 | Model selection | not started | `references/model-selection.md` | Current model docs/pricing |
 | Safety / data handling | not started | `references/data-safety.md` | Anthropic privacy/security docs + local policy |
-| Cross-agent workflows | derived | `references/cross-agent-collaboration.md` | OpenAI / Google / Anthropic official tooling docs |
+| Cross-agent workflows | derived; partial human-agent teams lesson 3 text, 2026-12-07 | `references/cross-agent-collaboration.md` | OpenAI / Google / Anthropic official tooling docs |
 
 ## Per-lesson note template
 
@@ -28,3 +28,7 @@ Evidence and section coverage: `academy-notes/2026-09-27-practice-intake.md`.
 Delivery map: task framing → idea-to-spec; prompting → design-or-repair-prompt; agent/context methods → plan-agent-work; evaluations → test-and-iterate and evals/TASK_CRAFT.md.
 
 Read text: partial. Exercises executed: none. Real-model effectiveness measured: no. Outstanding Academy lessons and user notes should be integrated incrementally rather than marked completed in bulk.
+
+## Partial Academy intake (2026-12-07)
+
+Two public lesson-text sections are now recorded in `skills/task-craft/references/learning-provenance.md`: configuration and multi-file skills, and effective human-agent team practices. Other lesson bodies and embedded media remain incomplete; no exercises, quiz, badge, or measured effect is claimed. This does not replace official product documentation.
