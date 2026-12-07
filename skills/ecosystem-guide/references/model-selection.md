@@ -1,10 +1,10 @@
 # Claude model selection
 
-Last verified: 2026-11-23
+Last verified: 2026-12-07
 
-Models change. Verify official documentation and the actual platform, provider, plan and account before recommending or pinning a model. This November 23, 2026 snapshot does not establish personal access, applicable retention terms, or measured task quality.
+Models change. Verify official documentation and the actual platform, provider, plan and account before recommending or pinning a model. This December 7, 2026 snapshot does not establish personal access, applicable retention terms, or measured task quality.
 
-## Current published Claude API lineup (November 23, 2026 JST)
+## Current published Claude API lineup (December 7, 2026 JST)
 
 | Model and release | API ID | Base USD / million input-output tokens | Thinking / default effort |
 | --- | --- | --- | --- |
@@ -20,16 +20,17 @@ All four have a documented **1M context window and 128K standard maximum output*
 ## Fable 5.2 / Mythos 5.2 rollout and migration (November 9, 2026)
 
 - **Two distinct access routes:** Fable 5.2 (`claude-fable-5-2`) is the published general model; Mythos 5.2 (`claude-mythos-5-2`) shares its core specs and $8/$40 pricing but requires verification through an Anthropic program. Publication is not approval for a specific organization, user, region or Claude surface. Do not route ordinary users automatically to Mythos.
-- **Retention is an eligibility gate:** Fable 5.2 and Mythos 5.2 require **30-day retention** and are not available under zero data retention (ZDR) unless Anthropic explicitly authorizes it. A Claude API workspace lacking the required retention returns HTTP 400. They are also not supported on Priority Tier. Never infer patient/organization-restricted data is permitted just from published model availability.
+- **Retention is an eligibility gate:** Fable 5.2 and Mythos 5.2 ordinarily require **30-day retention** and are not available under Legacy ZDR without express Anthropic authorization. Since November 23, eligible organizations may use Covered Models through Enterprise Frontier Safeguards (EFS ZDR); this requires an approved, configured workspace and customer-owned storage, not merely a subscription or Legacy ZDR agreement. An incompatible retention configuration can cause HTTP 400. Neither Fable 5.2 nor Mythos 5.2 supports legacy Priority Tier; check provider-specific eligibility separately. EFS is not a grant of HIPAA readiness or permission to process restricted data; see the current feature eligibility table.
 - **Thinking/prefix integrity:** Both enforce prefix binding for all accounts. Reusing later-turn thinking blocks after modifying an earlier `system` prompt, tool definition or message can return HTTP 400. They can read older models' thinking blocks on the Claude API and Google-managed Claude on Google Cloud, but other models cannot read Fable/Mythos 5.2 thinking blocks. Across accounts, those blocks can be dropped; preserve append-only histories and regression-test migrations and model fallbacks.
 - **Tool compatibility:** On most platforms `computer_20251124` is rejected; use `computer_toolset_20260801` (Amazon Bedrock retains an exception). For the beta advisor tool, a Fable 5.2 or Mythos 5.2 executor accepts only one of these models as advisor. Forced tool choices remain restricted. Validate each provider's actual support before switching.
 - **Safeguard behavior:** Anthropic reports that some cyber and research-biology prompts to Fable 5.2 may be handled by an older-model fallback under its safety safeguards. This does not imply an account can select Mythos, or that Fable 5.2 always executes the requested model. Inspect actual model information and evaluate task-specific behavior; do not assume a published benchmark transfers to biomedical workflows.
 
 ## Migration and product-surface caveats
 
-- **Fast-mode deadline (November 30, 2026):** Fast mode on Claude Opus 4.8 was deprecated October 30 and is scheduled for removal November 30. Requests to `claude-opus-4-8` with `speed: "fast"` will fail after removal. Migrate fast-mode usage to a supported route such as Opus 5.5 after checking beta headers, product/provider support, premium pricing and real latency/cost; **this is a fast-mode retirement, not proof that all Opus 4.8 API access ends that day**. Test the requested model and whether `usage.speed` actually shows fast execution.
-
-- **Deadline:** `claude-sonnet-4-5-20250929` was deprecated September 30, 2026 and retires **November 30, 2026** on Anthropic-operated platforms. Its recommended replacement is `claude-sonnet-5-5`. Bedrock and Google Cloud set independent retirement dates. Haiku 4.5 is still listed as active.
+- **Removed November 30, 2026:** Opus 4.8 fast mode is no longer supported on the Claude API; requests with `speed: "fast"` now fail. Standard-speed Opus 4.8 remains available. Remove the speed setting to keep that model, or check support and premium pricing before migrating to fast Opus 5.5. Inspect fallback configuration and create/use an updated Managed Agents agent version where applicable. Fast mode for Fable/Mythos 5.2 and Opus 5.5 is provider/API-specific; on the direct Claude API the published fast input/output prices are $16/$80 and $8/$40 per MTok, respectively.
+- **Retired November 30, 2026:** both Sonnet 4.5 IDs (`claude-sonnet-4-5-20250929`, `claude-sonnet-4-5`) fail on Anthropic-operated platforms. Replace with Sonnet 5.5. Bedrock runtime still lists Sonnet 4.5 as deprecated; check other provider schedules. Haiku 4.5 remains active in the API lifecycle table.
+- **Upcoming API retirement:** Opus 4.5 (`claude-opus-4-5-20251101` and its undated alias) was deprecated November 23 and retires January 22, 2027 on the Claude API; plan migration to Opus 5.5 and test pinned clients.
+- **Different change: Sonnet 4.6 selectors.** From December 8, 2026 it leaves Claude chat/Cowork selectors for Free, Pro, Max and Ultra; from December 17 it leaves the Claude Code model list for Pro, Max and Ultra. Team/Enterprise and Claude Platform API access are not affected by this announcement. Existing chats stay saved, but not all chats, tasks or scheduled tasks automatically switch; check each affected task/model selection and use `/model` for Code sessions. This is not a Sonnet 4.6 API retirement.
 - **Compatibility:** Opus 5.5 and Fable 5.1 do not permit disabling thinking, and forced tool selection may error. Sonnet 5.5 changes thinking and advisor-tool compatibility. Haiku 5.5 can reject earlier manual thinking budgets, non-default sampling settings, assistant prefills or legacy computer-tool types, and tokenizes some existing text differently. Read the model-specific migration guide before updating live applications; supported computer-tool versions vary by provider.
 - **Claude Code:** `opus`, `sonnet`, `haiku` and `fable` are provider-dependent aliases, not frozen model IDs. Some partner providers still resolve aliases to older versions. Check `/model`, your provider deployment and CLI version. At this verification, minimum Claude Code versions for Opus/Sonnet/Haiku 5.5 are respectively 2.1.280 / 2.1.284 / 2.1.293.
 - **Access and tests:** Published availability on Claude API/cloud platforms does not guarantee claude.ai, Cowork, region, plan or account access. Distinguish published specs, model availability for the account, successful requests and measured results. Query the Models API for applicable capability/limit metadata.
@@ -56,3 +57,6 @@ All four have a documented **1M context window and 128K standard maximum output*
 - https://platform.claude.com/docs/en/release-notes/overview
 - https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed
 - https://platform.claude.com/docs/en/build-with-claude/fast-mode
+- https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
+- https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview
+- https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list

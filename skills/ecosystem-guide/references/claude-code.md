@@ -1,6 +1,12 @@
 # Claude Code: where guidance belongs
 
-Last verified: 2026-11-23
+Last verified: 2026-12-07
+
+## Claude Code release 2.1.337 (December 4, 2026)
+
+- Terminal `/plugin install` accepts Git addresses. Installing from a repository is an explicit code/trust decision, not just a lookup; organization-blocked plugins remain blocked. Use an approved source and verify the installed package and scope.
+- Desktop, cloud and Remote Control sessions can move a running skill to the background on supported first-party providers. For forked skills, current Code docs say `background: false` waits for the result; background forks have narrower tool access and edits may be outside the conversation checkpoint. Do not assume a fork carries the full conversation history or that `/rewind` reverses all its edits. Noninteractive SDK/`-p` runs wait for forked skills. Keep these host-specific fields out of portable Skill frontmatter.
+- Noninteractive Claude Code and Agent SDK now fail with an error result and exit 1 if auto mode cannot check an action. Treat that as an execution failure, not a reason to disable permission checking. Verify the local CLI version before relying on any new behavior.
 
 ## Claude Code release 2.1.330 (November 20, 2026)
 
@@ -45,7 +51,7 @@ Guidance in `CLAUDE.md` is advisory context. To block an action regardless of wh
 
 ## Skill frontmatter that only Claude Code understands
 
-`when_to_use`, `disable-model-invocation`, `user-invocable`, `paths`, `context: fork`, `agent`, `model`, `effort`, `hooks`, `arguments`, `allowed-tools` pre-approval, `` !`cmd` `` injection, `${CLAUDE_SKILL_DIR}`. Skills that must also upload to claude.ai or the API should use only the Agent Skills spec fields (`name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`); other fields fail packaging.
+`when_to_use`, `disable-model-invocation`, `user-invocable`, `paths`, `context: fork`, `agent`, `background`, `model`, `effort`, `hooks`, `arguments`, `allowed-tools` pre-approval, `` !`cmd` `` injection, `${CLAUDE_SKILL_DIR}`. Skills that must also upload to claude.ai or the API should use only the Agent Skills spec fields (`name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`); other fields fail packaging.
 
 ## Sources
 

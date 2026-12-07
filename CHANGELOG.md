@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.7 - 2026-12-07
+
+- Confirmed the November 30 Sonnet 4.5 API retirement and Opus 4.8 fast-mode removal; documented the January 22, 2027 Opus 4.5 API deadline and December 8/17 Sonnet 4.6 consumer-surface selector changes without implying an API retirement. Main model lineup and base/cache prices unchanged.
+- Distinguished November 23 Enterprise Frontier Safeguards ZDR from Legacy ZDR and HIPAA readiness; added December 1 Bedrock Managed Agents, December 3 Terraform beta, and December 4 Enterprise file-check limitations. No changes to data-handling settings or cloud resources.
+- Added Claude Code 2.1.337 skill background execution/permission and plugin-install boundaries. Recorded partial public Academy lesson-text intake and a bounded, observable human-agent delegation example; no Academy exercise or model effectiveness evaluation run.
+- Aligned plugin and both Skill metadata versions; kept eval cases, marketplace names, source manifest and existing status baselines unchanged. New monitored source registration remains pending a network-capable baseline refresh. Account installation and synchronization unverified.
+
 ## 0.3.6 - 2026-11-23
 
 - Replaced the stale current Fable 5.1 routing entry with the November 9 Claude Fable 5.2 release; distinguished verified-only Mythos 5.2, $8/$40 token pricing, $0.20 cache reads, ZDR/30-day retention restrictions, prefix/thinking-block compatibility, computer-tool/advisor constraints, and research-biology safeguard fallbacks.

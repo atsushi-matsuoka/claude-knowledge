@@ -1,6 +1,6 @@
 # Choose a workflow proportionate to the task
 
-Last verified: 2026-09-27
+Last verified: 2026-12-07
 
 ## Basis
 
@@ -18,7 +18,14 @@ Task / owner / dependencies / input versions / allowed changes / output path / a
 
 Example: one agent drafts a specification, a second reviews constraints read-only, and the first reconciles supported findings before implementation. Use this only when a separate review is useful; do not deploy a three-agent pipeline for a sentence edit.
 
+## Gradual delegation in a shared human-agent workflow
+
+For a recurring team task, write the shared objective and artifact location, identify a human decision owner, specify what each agent may read or change, and define observable promotion criteria before widening autonomy. Do not grant unrestricted access just to reduce handoffs.
+
+Synthetic example: for a weekly public documentation digest, a read-only agent prepares a draft with dated links and an owner signs off on publication. After three consecutive digests meet the pre-agreed citation, scope and error checks, the owner may approve a narrowly bounded publishing workflow. If a source is unavailable or a check fails, return to draft-only. Three is an illustrative acceptance threshold, not an experimentally validated rule. This adapts a retrieved Academy lesson; the lesson's exercise and downstream effectiveness have not been measured.
+
 ## Sources
 
 - https://www.anthropic.com/engineering/building-effective-agents
 - https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+- https://academy.claude.com/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like
