@@ -1,6 +1,8 @@
 # Claude product surfaces
 
-Last verified: 2026-10-12
+Last verified: 2026-12-21
+
+December 21 review scope: current plugin component support and December Enterprise Plugins API release notes. Earlier historical sections retain their original verification scope.
 
 ## App experience and feature boundaries (verified 2026-10-12)
 
@@ -36,7 +38,7 @@ Consequences:
 A plugin folder installs everywhere, but each surface loads a subset:
 
 - **Skills**: chat, Cowork and Claude Code.
-- **Agents (subagents) and hooks**: Cowork and Claude Code; ignored in chat.
+- **Agents (subagents) and hooks**: Cowork and Claude Code; ordinary chat may ignore them, while the unified Claude experience has documented exceptions.
 - **Remote MCP (http/sse)**: all three (connect it from the plugin's Connectors tab in chat/Cowork).
 - **Local MCP (command)**: Cowork on the user's computer and Claude Code; ignored in chat.
 - **Top-level `bin/`**: Claude Code only; makes chat and Cowork refuse the whole plugin.
@@ -47,9 +49,15 @@ A plugin folder installs everywhere, but each surface loads a subset:
 - Never assume something installed on one surface exists on another. Name the surface for each instruction.
 - Distinguish "the model can do it" from "this plan, surface, or organization has it enabled".
 
+## Enterprise plugin publishing (December 2026)
+
+The Enterprise Plugins API became generally available December 14. New integrations should use the documented API version and current schema rather than assuming the old beta header remains required; content-scan reason values changed from hyphens to underscores when using the GA contract. On December 18 Anthropic documented staged distribution for Git-synced plugin updates: a newer version can await scanning while an older version is still served. For organization-managed plugins distinguish `latest_version_id` from `served_version_id`, and confirm actual member installation/enablement independently. Member-owned plugins have distinct controls. A merged GitHub commit is not evidence of scanning, serving, synchronization or activation, and none of these account operations is authorized by a repository-only maintenance task.
+
 ## Sources
 
 - https://code.claude.com/docs/en/skills (where skills live; Cowork and cloud; synced skills)
 - https://claude.com/docs/plugins/platform-support (component support by app)
 - https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview (API and upload constraints)
 - https://claude.com/resources/articles/cowork-is-now-claude (September 16, 2026 rollout and integrated app experience)
+- https://platform.claude.com/docs/en/manage-claude/plugins-api
+- https://platform.claude.com/docs/en/release-notes/overview

@@ -1,6 +1,8 @@
 # Claude API routing
 
-Last verified: 2026-12-07
+Last verified: 2026-12-21
+
+December 21 review scope: December 9–18 Platform release notes and asynchronous-tool documentation. Earlier historical sections retain their original verification scope.
 
 For Claude API/SDK implementation, prefer current first-party references and Anthropic's official `claude-api` Agent Skill when it is available. That official skill is designed to supply up-to-date API reference material and language-specific SDK guidance.
 
@@ -50,6 +52,13 @@ For independent work that merits orchestration, set a session budget before runn
 - December 3: the official Terraform provider `anthropics/anthropic` entered beta for organization and Managed Agents resources. Provider/resource coverage differs by platform. Treat plan/apply, credentials, Terraform state and deletions as infrastructure operations: pin the intended organization, inspect the plan and require the applicable deployment approval. No provider install or cloud resource change was performed.
 - December 4: Enterprise inference-hook file checks cover selected app uploads, not all data ingress. See the current data-retention and file-check docs before designing restricted-data workflows.
 
+## December 9–18, 2026: asynchronous tools and integration changes
+
+- December 9: Messages API asynchronous tools let the client report an unfinished tool result with `status: "running"` and later deliver its actual result; a wait tool can coordinate work. Check the model's `capabilities.async_tools.supported` and provider support before using it. Managed Agents has a separate beta enabled through the session's `async_tools` setting. Track each call and its terminal result; pending, denied, failed and completed work are different states. Do not equate either API with Claude Code MCP task backgrounding.
+- December 15: Managed Agents sandbox networking increasingly rejects API keys from other organizations. Use an approved workspace and execution environment rather than attempting to evade the restriction. Terraform provider changes to object-valued attributes also require review of the pinned provider changelog and plan before any apply.
+- December 16: Rust SDK entered public beta; its pre-1.0 interface can change. This is not the Claude Agent SDK. OpenTelemetry export is generally available; check the current destination configuration and trace schema rather than relying on historical beta headers. Exported traces can contain request/response content; confirm data destinations and access policies first.
+- December 18: the Claude API TLS certificate change uses P-384. Test clients using TLS 1.2 with restricted curve support or certificate pinning; use TLS 1.3 where supported, or verify P-384 compatibility. Do not disable certificate verification as a workaround. No client migration or network call to a model was performed here.
+
 ## Sources
 
 - https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill
@@ -67,3 +76,5 @@ For independent work that merits orchestration, set a session budget before runn
 - https://platform.claude.com/docs/en/managed-agents/amazon-bedrock
 - https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform
 - https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools
+- https://platform.claude.com/docs/en/managed-agents/async-tools

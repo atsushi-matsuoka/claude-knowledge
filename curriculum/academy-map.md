@@ -12,7 +12,7 @@ Academy is used as the **learning sequence**, not as the canonical source for vo
 | Agent Skills | partial lesson 3 text, 2026-12-07; no course completion | `references/agent-skills.md` | Claude Platform + Claude Code docs |
 | MCP | not started | `references/mcp.md` | Claude Code / Claude Platform docs |
 | Claude API | not started | `references/api-routing.md` | Official `claude-api` skill + Platform docs |
-| Model selection | not started | `references/model-selection.md` | Current model docs/pricing |
+| Model selection | partial public effort-selection tutorial text, 2026-12-21; no course completion | `references/model-selection.md` | Current model docs/pricing |
 | Safety / data handling | not started | `references/data-safety.md` | Anthropic privacy/security docs + local policy |
 | Cross-agent workflows | derived; partial human-agent teams lesson 3 text, 2026-12-07 | `references/cross-agent-collaboration.md` | OpenAI / Google / Anthropic official tooling docs |
 
@@ -32,3 +32,7 @@ Read text: partial. Exercises executed: none. Real-model effectiveness measured:
 ## Partial Academy intake (2026-12-07)
 
 Two public lesson-text sections are now recorded in `skills/task-craft/references/learning-provenance.md`: configuration and multi-file skills, and effective human-agent team practices. Other lesson bodies and embedded media remain incomplete; no exercises, quiz, badge, or measured effect is claimed. This does not replace official product documentation.
+
+## Partial Academy intake (2026-12-21)
+
+Public tutorial text: [Choosing the right effort level in Claude Code](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code). See the provenance and original calibration workflow in task-craft references. Exercises, media, course completion and outcome measurement remain unverified.

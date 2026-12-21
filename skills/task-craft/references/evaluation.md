@@ -1,6 +1,8 @@
 # Evaluate the outcome, not the appearance of the prompt
 
-Last verified: 2026-09-27
+Last verified: 2026-12-21
+
+December 21 review scope: public Academy effort-selection tutorial and existing evaluation principles. Earlier historical sections retain their original verification scope.
 
 ## Basis
 
@@ -24,8 +26,15 @@ Use development examples for refinement. Keep held-out cases out of tuning; once
 
 Retain a change only when it improves the predefined target without critical regression on preserved requirements. Otherwise report mixed results, no demonstrated benefit or unmeasured effect. Unit-test success is not an LLM effectiveness result.
 
+## Calibrate effort separately from Skill effectiveness
+
+Use development examples to tune resource use; keep the existing held-out set untouched. Start at the model's default effort, predefine an observable acceptance rule, and change one setting at a time only if authorized. Record all attempts, latency, available cost and unmet requirements. If the model changes, re-establish its default baseline rather than carrying an effort label across models. Extra reasoning does not repair missing evidence, an unavailable tool or an authorization limit.
+
+Original synthetic example: a citation-checking workflow must preserve every DOI and flag every unsupported claim in a fixed development document. Compare default effort with one higher setting only after the default fails an acceptance check. Stop when the predefined requirement is met, or when the budget/permission limit is reached. Separately freeze the selected model and effort when comparing with- and without-Skill outputs on fresh cases. The Academy tutorial was read, not executed; no measured improvement is asserted.
+
 ## Sources
 
 - https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
 - https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
 - https://github.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb
+- https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code

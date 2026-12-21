@@ -1,6 +1,8 @@
 # Learning provenance and limits
 
-Last verified: 2026-12-07
+Last verified: 2026-12-21
+
+December 21 review scope: public Academy effort-selection tutorial text, not course completion. Earlier historical sections retain their original verification scope.
 
 ## What this version actually contains
 
@@ -24,6 +26,10 @@ For each future lesson, record its exact source, retrieved section, access statu
 
 Use current official docs for product facts. Treat educational notebooks with older model examples as method resources, not current model/API instructions. Record substantive contradictions rather than silently blending them.
 
+## Partial public tutorial intake (2026-12-21)
+
+Read the public tutorial on choosing effort in Claude Code, including the distinction between model and effort, the default on model changes, incremental adjustment, worked example and exercise instructions. Translated the principle into an original resource-calibration example and an acceptance rule in `evaluation.md`. The exercise, embedded media, quiz, paid model calls and measured outcomes were not executed. This is a tutorial-text intake, not completion of a model-selection or Claude Code course.
+
 ## Sources
 
 - https://academy.claude.com/
@@ -33,3 +39,4 @@ Use current official docs for product facts. Treat educational notebooks with ol
 - https://academy.claude.com/courses
 - https://academy.claude.com/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like
 - https://academy.claude.com/courses/introduction-to-agent-skills/configuration-and-multi-file-skills
+- https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code
