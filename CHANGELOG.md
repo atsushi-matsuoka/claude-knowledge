@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.8 - 2026-12-21
+
+- Rechecked published model lineup, base/cache-read prices and retirements. Updated Sonnet 4.6 selector removal to completed status; no API retirement implied.
+- Added December asynchronous-tool routing, Managed Agents network boundaries, Rust SDK beta, telemetry, TLS compatibility, Enterprise Plugins API GA and staged distribution, plus selected Claude Code release changes through 2.1.353.
+- Recorded public Academy effort-tutorial text intake and original development-set resource-calibration guidance; no exercise or model evaluation was executed.
+- Aligned plugin and both Skill versions. Preserved eval cases, marketplace names, source manifest and baseline. No account installation, sync, paid model call or infrastructure change.
+
 ## 0.3.7 - 2026-12-07
 
 - Confirmed the November 30 Sonnet 4.5 API retirement and Opus 4.8 fast-mode removal; documented the January 22, 2027 Opus 4.5 API deadline and December 8/17 Sonnet 4.6 consumer-surface selector changes without implying an API retirement. Main model lineup and base/cache prices unchanged.

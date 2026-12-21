@@ -1,6 +1,17 @@
 # Claude Code: where guidance belongs
 
-Last verified: 2026-12-07
+Last verified: 2026-12-21
+
+December 21 review scope: December Claude Code release notes and current Skills documentation. Earlier historical sections retain their original verification scope.
+
+## December 2026 releases through 2.1.353 (December 18)
+
+- 2.1.340 (December 8): administrators can lock effort through managed `lockedEffortLevel`; user preferences do not override a managed restriction. Verify the actual CLI version and settings before advising.
+- 2.1.345: workflow resume avoids re-running already completed agents. Preserve run identity and verify actual saved outputs; a resumed run is not automatically successful.
+- 2.1.347 (December 14): the beta `/eval-builder` helps evaluate Code Review against previous pull requests on eligible paid plans. This is distinct from plugin Skill evaluation. Do not launch evaluations that incur usage without approval.
+- 2.1.348 (December 15): some noninteractive paths emit managed-hook failures as stderr warnings. A process continuing does not prove every required hook succeeded; inspect logs and required artifacts.
+- 2.1.353: JSON output of `claude -p` can contain `earlier_results` when background work initiated another turn. A parser that only checks the last result can miss earlier outcomes. Check the exit status, per-turn results and real artifacts rather than parsing success from a final summary alone.
+- MCP-served Skills (documented beta, introduced November 25) use server-qualified invocation names; their `allowed-tools` frontmatter is ignored. Confirm the server's permissions and trust model rather than assuming a remotely served Skill can grant tool access.
 
 ## Claude Code release 2.1.337 (December 4, 2026)
 

@@ -1,10 +1,12 @@
 # Claude model selection
 
-Last verified: 2026-12-07
+Last verified: 2026-12-21
 
-Models change. Verify official documentation and the actual platform, provider, plan and account before recommending or pinning a model. This December 7, 2026 snapshot does not establish personal access, applicable retention terms, or measured task quality.
+December 21 review scope: published current lineup, standard and cache-read prices, and lifecycle/selector changes. Earlier historical sections retain their original verification scope.
 
-## Current published Claude API lineup (December 7, 2026 JST)
+Models change. Verify official documentation and the actual platform, provider, plan and account before recommending or pinning a model. This December 21, 2026 snapshot does not establish personal access, applicable retention terms, or measured task quality.
+
+## Current published Claude API lineup (December 21, 2026 JST)
 
 | Model and release | API ID | Base USD / million input-output tokens | Thinking / default effort |
 | --- | --- | --- | --- |
@@ -30,7 +32,7 @@ All four have a documented **1M context window and 128K standard maximum output*
 - **Removed November 30, 2026:** Opus 4.8 fast mode is no longer supported on the Claude API; requests with `speed: "fast"` now fail. Standard-speed Opus 4.8 remains available. Remove the speed setting to keep that model, or check support and premium pricing before migrating to fast Opus 5.5. Inspect fallback configuration and create/use an updated Managed Agents agent version where applicable. Fast mode for Fable/Mythos 5.2 and Opus 5.5 is provider/API-specific; on the direct Claude API the published fast input/output prices are $16/$80 and $8/$40 per MTok, respectively.
 - **Retired November 30, 2026:** both Sonnet 4.5 IDs (`claude-sonnet-4-5-20250929`, `claude-sonnet-4-5`) fail on Anthropic-operated platforms. Replace with Sonnet 5.5. Bedrock runtime still lists Sonnet 4.5 as deprecated; check other provider schedules. Haiku 4.5 remains active in the API lifecycle table.
 - **Upcoming API retirement:** Opus 4.5 (`claude-opus-4-5-20251101` and its undated alias) was deprecated November 23 and retires January 22, 2027 on the Claude API; plan migration to Opus 5.5 and test pinned clients.
-- **Different change: Sonnet 4.6 selectors.** From December 8, 2026 it leaves Claude chat/Cowork selectors for Free, Pro, Max and Ultra; from December 17 it leaves the Claude Code model list for Pro, Max and Ultra. Team/Enterprise and Claude Platform API access are not affected by this announcement. Existing chats stay saved, but not all chats, tasks or scheduled tasks automatically switch; check each affected task/model selection and use `/model` for Code sessions. This is not a Sonnet 4.6 API retirement.
+- **Different change: Sonnet 4.6 selectors.** It was removed from Claude chat/Cowork selectors for Free, Pro, Max and Ultra on December 8, 2026, and from the Claude Code model list for Pro, Max and Ultra on December 17. Team/Enterprise and Claude Platform API access are not affected by this announcement. Existing chats stay saved, but not all chats, tasks or scheduled tasks automatically switch; check each affected task/model selection and use `/model` for Code sessions. This is not a Sonnet 4.6 API retirement.
 - **Compatibility:** Opus 5.5 and Fable 5.1 do not permit disabling thinking, and forced tool selection may error. Sonnet 5.5 changes thinking and advisor-tool compatibility. Haiku 5.5 can reject earlier manual thinking budgets, non-default sampling settings, assistant prefills or legacy computer-tool types, and tokenizes some existing text differently. Read the model-specific migration guide before updating live applications; supported computer-tool versions vary by provider.
 - **Claude Code:** `opus`, `sonnet`, `haiku` and `fable` are provider-dependent aliases, not frozen model IDs. Some partner providers still resolve aliases to older versions. Check `/model`, your provider deployment and CLI version. At this verification, minimum Claude Code versions for Opus/Sonnet/Haiku 5.5 are respectively 2.1.280 / 2.1.284 / 2.1.293.
 - **Access and tests:** Published availability on Claude API/cloud platforms does not guarantee claude.ai, Cowork, region, plan or account access. Distinguish published specs, model availability for the account, successful requests and measured results. Query the Models API for applicable capability/limit metadata.
@@ -59,4 +61,4 @@ All four have a documented **1M context window and 128K standard maximum output*
 - https://platform.claude.com/docs/en/build-with-claude/fast-mode
 - https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
 - https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview
-- https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list
+- https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-was-removed-from-the-model-selector-and-model-list
