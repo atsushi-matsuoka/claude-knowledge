@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:27:36.604169+00:00",
+  "generated_at": "2026-12-27T06:14:10.501907+00:00",
   "sources": {
     "anthropic-agent-skills-overview": {
       "ok": true,
@@ -7,8 +7,8 @@
       "final_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "3693331132a3457caa79d256aa1aa7f1188eac0b9cb379ce894ef02276a753ec",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "1f84a3c940b8af62c705ce62db4ab166409c58a925e530ded7424684c9f3b02c",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"
     },
     "anthropic-claude-api-skill": {
@@ -17,8 +17,8 @@
       "final_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "240358d21d5adcf0932c93708068c3a559427b3a95acb1c2d2cb434b550ee877",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "b173bce537fd1a584e6cda677d1250bc39c306f2e31f049484e27d3c1addf747",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill"
     },
     "anthropic-claude-code-features": {
@@ -26,9 +26,9 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/features-overview.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:43 GMT",
-      "sha256": "568b151f5942c1ad1eb4aaae092f0aada61349fbc21c89146c7faf03cffcd04a",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 04:45:47 GMT",
+      "sha256": "c99da7db418233f927e50640cb52223e9fa7906b1f346f866359fef3140dfcbd",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/features-overview"
     },
     "anthropic-claude-directory": {
@@ -36,29 +36,29 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/claude-directory.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:44 GMT",
-      "sha256": "ac34ce92e72975474319cdfe41e7c06ca3c2514ea27e947d92112a9c7f9c5204",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 04:45:45 GMT",
+      "sha256": "4e3c77df08d3bb688b1f40799c37f78180292f69909b719570cf52f32ae8df2f",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/claude-directory"
     },
     "openai-build-skills": {
       "ok": true,
       "status": 200,
       "final_url": "https://learn.chatgpt.com/docs/build-skills",
-      "etag": "\"74a79463b9d7714ef48f43aeb0e95156\"",
-      "last_modified": "Sat, 19 Dec 2026 23:25:08 GMT",
-      "sha256": "e15efb3e2215d36836f96244a90f7ba2b9aacb01564c1bd85f7be25e9cc6402f",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "etag": "\"0b5e268557829f892a2f7bb617bf6679\"",
+      "last_modified": "Sat, 26 Dec 2026 20:42:00 GMT",
+      "sha256": "cfd5a2012a7796b03374c9a01e766ae4048af33d7ed7a4eb7bc0b8f3aa23bc78",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://learn.chatgpt.com/docs/build-skills"
     },
     "openai-astra-skills-guidance": {
       "ok": true,
       "status": 200,
       "final_url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
-      "etag": "\"42132c263ae49ac1703e952054e4aa96\"",
-      "last_modified": "Sat, 19 Dec 2026 23:24:57 GMT",
-      "sha256": "f70b614de59479fa59aab9dcf0a3978c919772e16a1173b8345b081992620cef",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "etag": "\"1a5ba5730496d7a3ff004ead9367c1e1\"",
+      "last_modified": "Sat, 26 Dec 2026 20:41:02 GMT",
+      "sha256": "04b17351c5c5d9bd176a683a3b82dff81b3438d0cd979cf36ae1faa9aad445ef",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra"
     },
     "google-gemini-skills": {
@@ -68,7 +68,7 @@
       "etag": "\"5b98b50503e4efb2a4c5333fde5c40eb687b66f7e9876b278406e6c58f1b484d\"",
       "last_modified": null,
       "sha256": "497015ba4b248d53e830ac4d4388160d72d3051630d9db227787703dc7c58276",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md"
     },
     "google-gemini-context": {
@@ -78,7 +78,7 @@
       "etag": "\"cb5d775fcdf0232091d825d08938a9b94ad228c1624add27c8200e3e4d421808\"",
       "last_modified": null,
       "sha256": "3563c86c9aa7345c88a339c00af6bc17b12a62d95e36d2b54963fdaf07fcade3",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md"
     },
     "anthropic-claude-code-skills": {
@@ -86,9 +86,9 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/skills.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:38 GMT",
-      "sha256": "4a10f3fbc82dbc37b40eda0200ce91f4995cbf449bc43b1a68a36b5befb4620b",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 04:45:40 GMT",
+      "sha256": "5c2252a8163a3c791b512b53b8ce84ab3f8f26e17d9e36dc303e6dd1e70c2f33",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/skills"
     },
     "anthropic-claude-code-memory": {
@@ -96,9 +96,9 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/memory.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:40 GMT",
-      "sha256": "d922285ae657478f1f15a11f5774678ae1cac89804a76d21be8c3fa9b34356b7",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 04:45:44 GMT",
+      "sha256": "d6a3403e12dd4ce2879d1e637b843032d4687cb93feae1a8cbd8a43f19d01be8",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/memory"
     },
     "anthropic-plugin-platform-support": {
@@ -106,9 +106,9 @@
       "status": 200,
       "final_url": "https://claude.com/docs/plugins/platform-support.md",
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 04:22:46 GMT",
+      "last_modified": "Sun, 27 Dec 2026 02:02:28 GMT",
       "sha256": "686e9a3c8687bd47d1b5326ab17ee720c11a2a8768b7179fafcb8c8980c5e6dd",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://claude.com/docs/plugins/platform-support"
     },
     "anthropic-plugin-evals": {
@@ -116,9 +116,9 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/plugin-evals.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:59 GMT",
-      "sha256": "cfed1b9cd261ec88f3a087854ca9a44bedabe1435fa55fe9dbce0a7d2844c23d",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 05:12:57 GMT",
+      "sha256": "a04b9aa271b7a94b2f3d1c46d05087e2980511470fad939397f858662f166fc5",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/plugin-evals"
     },
     "anthropic-plugin-marketplaces": {
@@ -126,9 +126,9 @@
       "status": 200,
       "final_url": "https://code.claude.com/docs/en/plugins/create-marketplace.md",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:29:59 GMT",
-      "sha256": "d9addf9c8be70b1f049502d96d2197a02c4dd57729026d15397d86d06b4efe9a",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "last_modified": "Sat, 26 Dec 2026 05:12:00 GMT",
+      "sha256": "6b38405c96f4f920fbaed0236b8b88549e5994bdc6a288b66be1acdcdb15609c",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://code.claude.com/docs/en/plugins/create-marketplace"
     },
     "anthropic-agent-skills-best-practices": {
@@ -138,7 +138,7 @@
       "etag": null,
       "last_modified": null,
       "sha256": "3a85b127d8508113cb2c4ef06112938dffffc4020b49967b7684d9206819568b",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices"
     },
     "anthropic-models-overview": {
@@ -147,8 +147,8 @@
       "final_url": "https://platform.claude.com/docs/en/models/overview.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "3465f3c326f708cc1d16c922fc9d89bc1f5c1702d3cd113547577bda835c135f",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "6394a5a7e2e0ea5c023638514a82e043407cd8a676941eb9d2fe1822019f7137",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/about-claude/models/overview"
     },
     "anthropic-pricing": {
@@ -157,8 +157,8 @@
       "final_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "096ea883ab616d3d1bbb35451f210850d757f5927351cde4debef9fdd2dcd0bb",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "c23c08cb017697a77de0f400b595f9500633619943862579acc4daa86099b804",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
     "anthropic-prompt-overview": {
@@ -168,7 +168,7 @@
       "etag": null,
       "last_modified": null,
       "sha256": "2e3162f78c6d4f14571cc60f24a9bb6c9fe159d25a366a3c25f0fa7f615bbde0",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
     },
     "anthropic-prompt-practices": {
@@ -177,8 +177,8 @@
       "final_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "c85cc807d49f46d6d251d11b6dda1accfda69570c74166751dd4e4a7aa34f82c",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "4d1ae97c97c6909b42c7a88ba3b3de1521d6031d062136efee58d0cae69d1abc",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
     },
     "anthropic-develop-tests": {
@@ -187,8 +187,8 @@
       "final_url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md",
       "etag": null,
       "last_modified": null,
-      "sha256": "8945433020b54cbfb2939c28bf8409c7c88450bdeda4d6dee169b1b11cac1b17",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "sha256": "d12f0f76b9411602881ecf58d652afea59fecb9cea0196eb549015f2395d11c9",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
     },
     "anthropic-effective-agents": {
@@ -198,7 +198,7 @@
       "etag": null,
       "last_modified": null,
       "sha256": "bac7ec30df7f9e586cf51975828fa17d732724b9639a8235a6912e3ddad53674",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://www.anthropic.com/engineering/building-effective-agents"
     },
     "anthropic-context-engineering": {
@@ -208,7 +208,7 @@
       "etag": null,
       "last_modified": null,
       "sha256": "be1cf3505f8e22e1202f8fbbbc0e7516d6f956b475a32bedf457b25cf45537e5",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
     },
     "anthropic-agent-evaluation": {
@@ -218,7 +218,7 @@
       "etag": null,
       "last_modified": null,
       "sha256": "5db81476f71cce5d4ec41f639e74d6645331916071a6a18484ee4a7c3be14fd6",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
     },
     "anthropic-course-prompt-process": {
@@ -228,7 +228,7 @@
       "etag": "\"c429dac8a04c9dae5224ea0b61bdc80b975e4c8894e588dc15d78966ccbe63eb\"",
       "last_modified": null,
       "sha256": "7f751188a108a4744556a46b891ec6db7c990bc7f4280f6b166de7e1f5e8429f",
-      "checked_at": "2026-12-20T05:27:36.604169+00:00",
+      "checked_at": "2026-12-27T06:14:10.501907+00:00",
       "url": "https://github.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb"
     }
   }
